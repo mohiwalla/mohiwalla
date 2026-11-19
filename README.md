@@ -2,6 +2,10 @@
 
 i churn tokens into products
 
-🦖 [dino](https://dino.mohiwalla.com/?mode=funny&nsfw=on&farts=off&volume=100&multiplier=1&daynight=on) · 😂 [memes](https://memes.mohiwalla.com) · [<img src="profile/laddu.png" height="16" alt=""> laddu](https://laddu.wtf) · 🧪 [lab](https://lab.mohiwalla.com) · 🏅 [badges](https://holopin.io/@mohiwalla)
+🦖 <a href="https://dino.mohiwalla.com/?mode=funny&amp;nsfw=on&amp;farts=off&amp;volume=100&amp;multiplier=1&amp;daynight=on" target="_blank" rel="noopener noreferrer">dino</a> ·
+😂 <a href="https://memes.mohiwalla.com" target="_blank" rel="noopener noreferrer">memes</a> ·
+<a href="https://laddu.wtf" target="_blank" rel="noopener noreferrer"><img src="profile/laddu.png" height="16" alt=""> laddu</a> ·
+🧪 <a href="https://lab.mohiwalla.com" target="_blank" rel="noopener noreferrer">lab</a> ·
+🏅 <a href="https://www.holopin.io/@mohiwalla#badges" target="_blank" rel="noopener noreferrer">badges</a>
 
 <img alt="An image of @mohiwalla's GitHub report" src="https://github-stats-extended.vercel.app/api?username=mohiwalla&theme=dark&show_icons=true&hide_border=true&layout=compact" />
